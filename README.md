@@ -54,6 +54,8 @@ As tecnologias citadas refletem **experiência de estudo e aplicação**, não n
 
 ## Como acompanho os projetos
 
+O [Engineering Lab](https://github.com/users/StheffannyNAlves/projects/3) é meu quadro público de acompanhamento técnico. O [repositório central](https://github.com/StheffannyNAlves/engineering-lab) registra o catálogo, as etapas e a metodologia de trabalho. As implementações permanecem nos repositórios correspondentes; propostas ainda não validadas não são apresentadas como produtos prontos.
+
 Distingo estudos, especificações, protótipos e resultados validados. Os repositórios de implementação registram o progresso técnico; os trabalhos acadêmicos e institucionais mantêm seu contexto e autoria. Projetos ainda em concepção não são apresentados como produtos funcionais.
 
 ## Comunidade acadêmica
